@@ -11,7 +11,6 @@ import MaintenancePage   from '../pages/maintenance/MaintenancePage'
 import TrabajosTerminadosPage from '../pages/trabajos/TrabajosTerminadosPage'
 import ContactPage       from '../pages/contact/ContactPage'
 import AboutPage         from '../pages/about/AboutPage'
-
 // Auth
 import LoginPage              from '../pages/auth/LoginPage'
 import PoliticaPrivacidadPage   from '../pages/legal/PoliticaPrivacidadPage'

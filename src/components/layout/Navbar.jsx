@@ -5,6 +5,7 @@ import { IoMenuOutline, IoCloseOutline, IoSunnyOutline, IoMoonOutline } from 're
 import { companyInfo, catalogProducts } from '../../features/catalog/catalogData'
 import { useThemeStore } from '../../store/themeStore'
 import { useAuthStore } from '../../store/authStore'
+import ChristmasLights from '../christmas/ChristmasLights'
 import clsx from 'clsx'
 
 const publicLinks = [
@@ -54,7 +55,7 @@ export default function Navbar() {
 
   return (
     <header style={navbarBg} className="sticky top-0 z-40 transition-shadow duration-300">
-      <div className="h-[3px] bg-gradient-to-r from-brand-500 via-aqua-400 to-brand-500 animate-gradient" style={{ backgroundSize: '200% 100%' }} />
+      <ChristmasLights />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-[68px]">
@@ -63,7 +64,8 @@ export default function Navbar() {
           <Link to="/" className="flex items-center gap-3 group flex-shrink-0">
             <div className="relative">
               <img src="/newLogo3.jpeg" alt="MANHID"
-                className="h-9 w-9 lg:h-10 lg:w-10 rounded-xl object-cover ring-2 ring-aqua-500/40 group-hover:ring-aqua-500/80 transition-all" />
+                className="h-9 w-9 lg:h-10 lg:w-10 rounded-xl object-cover ring-2 ring-red-500/50 group-hover:ring-red-500/80 transition-all" />
+              <span className="absolute -top-2.5 -right-1.5 text-base leading-none select-none" style={{ transform: 'rotate(15deg)' }}>&#127877;</span>
               <span className="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 bg-green-500 rounded-full border-2" style={{ borderColor: 'var(--bg-nav)' }} />
             </div>
             <div className="hidden sm:block">

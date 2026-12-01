@@ -345,6 +345,84 @@ button, a {
 }
 
 /* ═══════════════════════════════════════════════════════════
+   NAVIDAD — decoraciones temporales
+═══════════════════════════════════════════════════════════ */
+
+/* Luces navideñas */
+.christmas-lights {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  height: 20px;
+}
+.lights-wire {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  width: 100%;
+  position: relative;
+}
+.lights-wire::before {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #333;
+  border-radius: 1px;
+}
+.bulb {
+  position: relative;
+  top: 3px;
+  width: 8px;
+  height: 12px;
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  background: var(--bulb-color);
+  box-shadow: 0 0 6px var(--bulb-color), 0 0 12px var(--bulb-color);
+  animation: bulb-glow 1.2s ease-in-out infinite alternate;
+}
+.bulb::before {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 4px;
+  background: #666;
+  border-radius: 2px 2px 0 0;
+}
+@keyframes bulb-glow {
+  0%   { opacity: 0.4; filter: brightness(0.6); }
+  100% { opacity: 1;   filter: brightness(1.2); }
+}
+
+/* Banner navideño */
+.christmas-banner {
+  background: linear-gradient(120deg, #1a472a 0%, #2d5a3f 30%, #8B0000 70%, #6d1515 100%);
+  color: white;
+  text-align: center;
+  padding: 6px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  position: relative;
+  overflow: hidden;
+}
+.christmas-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.08) 50%, transparent 100%);
+  animation: banner-shimmer 3s ease-in-out infinite;
+}
+@keyframes banner-shimmer {
+  0%, 100% { transform: translateX(-100%); }
+  50%      { transform: translateX(100%); }
+}
+
+/* ═══════════════════════════════════════════════════════════
    ACCESIBILIDAD — respeta "reducir movimiento"
 ═══════════════════════════════════════════════════════════ */
 @media (prefers-reduced-motion: reduce) {
@@ -355,4 +433,5 @@ button, a {
     scroll-behavior: auto !important;
   }
   .reveal { opacity: 1 !important; }
+  .snowfall { display: none !important; }
 }
