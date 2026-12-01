@@ -87,7 +87,12 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-gray-600"
+        <div className="mt-8 pt-5 text-center">
+          <p className="text-sm text-gray-400 mb-1">{"🎄 ¡Les deseamos una Feliz Navidad! ❄️"}</p>
+          <p className="text-xs text-gray-600">{"Gracias por confiar en nosotros este año"}</p>
+        </div>
+
+        <div className="mt-6 pt-6 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-gray-600"
           style={{ borderTop: '1px solid rgba(255,255,255,0.06)' }}>
           <p>© {new Date().getFullYear()} MANHID. Todos los derechos reservados.</p>
           <div className="flex items-center gap-4">
